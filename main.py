@@ -3,8 +3,14 @@ def main():
         {"name": "コーヒー", "amount": 300, "num": 2},
         {"name": "本", "amount": 500, "num": 1},
     ]
-    # ここに機能を追加
+    sum_items(items)
     print_items(items)
+
+def sum_items(items):
+    total = 0
+    for item in items:
+        total += item["amount"] * item["num"]
+    print(f"合計: {total}")
 
 def print_items(items):
     print("|商品名|金額|商品数|")
